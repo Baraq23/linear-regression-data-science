@@ -2,11 +2,11 @@
 
 A hands-on exploration of linear regression concepts and implementations as part of my journey learning AI and data science.
 
-## 🎯 Project Overview
+##  Project Overview
 
 This project contains a series of Jupyter notebooks that progressively build understanding of linear regression, from basic scikit-learn usage to implementing gradient descent from scratch. Each notebook focuses on different aspects of machine learning fundamentals.
 
-## 🛠 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - Python 3.7+
@@ -22,7 +22,7 @@ pip install numpy pandas matplotlib scikit-learn
 conda install numpy pandas matplotlib scikit-learn jupyter
 ```
 
-## 📚 Notebook Descriptions
+##  Notebook Descriptions
 
 ### 1. Notebook_01.ipynb - Scikit-learn Estimator
 **Topics Covered:**
@@ -72,7 +72,7 @@ conda install numpy pandas matplotlib scikit-learn jupyter
 
 **Key Learning:** The mathematical foundations behind how linear regression actually works.
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone this repository:
 ```bash
@@ -92,7 +92,7 @@ jupyter notebook
 
 4. Open and run the notebooks in order (01 through 05)
 
-## 📈 What I Learned
+##  What I Learned
 
 ### Technical Skills
 - **Scikit-learn fundamentals**: Model fitting, prediction, and evaluation
@@ -108,7 +108,7 @@ jupyter notebook
 - **Feature interpretation**: Understanding what model coefficients mean
 - **Optimization theory**: How gradient descent minimizes cost functions
 
-## 🔄 Next Steps
+##  Next Steps
 
 - Implement regularization techniques (Ridge, Lasso)
 - Explore polynomial regression
@@ -116,16 +116,16 @@ jupyter notebook
 - Work with larger, more complex datasets
 - Experiment with different optimization algorithms
 
-## 📊 Dataset Sources
+##  Dataset Sources
 
 - **Synthetic data**: Generated using scikit-learn's `make_regression`
 - **Diabetes dataset**: Built-in scikit-learn dataset for real-world application
 
-## 🤝 Contributing
+##  Contributing
 
 This is a personal learning project, but feedback and suggestions are welcome! Feel free to open issues or submit pull requests.
 
-## 📝 Notes
+##  Notes
 
 Each notebook is designed to be self-contained but builds upon concepts from previous notebooks. It's recommended to work through them sequentially for the best learning experience.
 
